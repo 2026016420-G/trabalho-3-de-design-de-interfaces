@@ -1,0 +1,21 @@
+/* Variáveis CSS
+As variáveis armazenam valores reutilizados em todo o projeto.
+Ajudam a manter a consistência e facilitam a manutenção do código.
+*/
+
+:root {
+    /* Cores */
+    --texto: #1b2430;
+    --principal: #0b6b63;
+    --fundo: #ffffff;
+    --fundo-claro: #eaf3f2;
+    --escuro: #12313a;
+
+    /* Fontes */
+    --fonte-base: 'Atkinson Hyperlegible', Arial, sans-serif;
+
+    /* Medidas */
+    --altura-menu: 64px;
+    --raio: 8px;           /* cantos arredondados de imagens, botões e campos */
+    --raio-grande: 12px;   /* cantos arredondados das seções */
+}

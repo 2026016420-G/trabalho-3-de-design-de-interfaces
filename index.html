@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Metatags para o Google -->
+    <meta name="description" content="Página educativa sobre inteligência artificial: o que é, como é usada na programação, na saúde, na agricultura, na robótica e na educação.">
+    <meta name="author" content="Guilherme Ferreira Ferraz">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://2026016420-g.github.io/trabalho-3-de-design-de-interfaces/">
+
+<!-- Metatags Open Graph (redes sociais) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="IA em foco">
+    <meta property="og:title" content="IA em foco: inteligência artificial">
+    <meta property="og:description" content="O que é inteligência artificial e como ela é usada na programação, na saúde, na agricultura, na robótica e na educação.">
+    <meta property="og:url" content="https://2026016420-g.github.io/trabalho-3-de-design-de-interfaces/">
+    <meta property="og:image" content="https://2026016420-g.github.io/trabalho-3-de-design-de-interfaces/img/robotica.jpg">
+
+    <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+
+<!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+
+<!-- Styles - a ordem é importante -->
+    <link rel="stylesheet" href="css/modern-normalize.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+
+<!-- Scripts -->
+    <script type="module" src="js/main.js"></script>
+
+    <title>IA em foco: inteligência artificial</title>
+</head>
+<body>
+    <header class="cabecalho">
+        <a class="marca" href="#inicio">
+            <img src="img/logo.svg" alt="Logotipo" width="40" height="40">
+            <span>IA em foco</span>
+        </a>
+        <input class="menu-check" type="checkbox" aria-label="Abrir ou fechar o menu">
+        <span class="menu-icone" aria-hidden="true"><span></span><span></span><span></span></span>
+        <nav class="menu" aria-label="Menu principal">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#formulario">Formulário</a></li>
+                <li><a href="#mosaico">Mosaico</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="secao1" id="inicio">
+            <h1>Inteligência artificial: o que é e como usamos hoje</h1>
+            <p>A inteligência artificial (IA) reúne técnicas de computação que permitem a um sistema executar tarefas que normalmente dependem de pessoas, como reconhecer padrões, entender linguagem e gerar textos e imagens. Ela avançou nos últimos anos por causa de computadores mais potentes, do grande volume de dados disponíveis e de novos algoritmos.</p>
+
+            <h2>A IA na programação</h2>
+            <p>Ferramentas de IA generativa criam trechos de código a partir de uma pergunta escrita em linguagem natural, explicam o que um código faz e ajudam na documentação. Elas funcionam como copilotos: aceleram tarefas repetitivas, mas não substituem quem programa, que precisa revisar o resultado.</p>
+            <figure class="figura-larga">
+                <img src="img/codigo.jpg" alt="Linhas de código HTML e SVG em um monitor" width="1000" height="667" fetchpriority="high">
+                <figcaption>Linhas de código em um monitor. A IA pode sugerir códigos como esses, mas a revisão é humana.</figcaption>
+            </figure>
+
+            <h2>A infraestrutura por trás da IA</h2>
+            <p>Os sistemas de IA funcionam em servidores: computadores de alto desempenho organizados em racks e mantidos ligados o tempo todo. Esse funcionamento contínuo exige muita energia e sistemas de refrigeração, por isso o consumo de energia é um dos desafios dessa tecnologia.</p>
+            <figure class="figura-estreita">
+                <img src="img/racks.jpg" alt="Dois racks azuis com cabos e placas eletrônicas" width="640" height="960" loading="lazy">
+                <figcaption>Racks de equipamentos eletrônicos em um laboratório de pesquisa.</figcaption>
+            </figure>
+
+            <h2>Usos e cuidados</h2>
+            <p>A IA já aparece na saúde, na agricultura, na robótica e na educação, como mostra a galeria a seguir. Mesmo assim, as respostas precisam ser conferidas, os dados pessoais devem ser protegidos e a decisão final deve continuar com as pessoas.</p>
+        </section>
+
+        <section class="secao2" id="galeria">
+            <h2>Inteligência artificial em imagens</h2>
+            <p>Exemplos de áreas em que a tecnologia é usada.</p>
+            <div class="galeria">
+                <figure>
+                    <img src="img/saude.jpg" alt="Radiografia do tórax" width="640" height="512" loading="lazy">
+                    <figcaption>Radiografia de tórax. A IA pode ajudar na análise de exames, sempre com a avaliação de um profissional.</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/agricultura.jpg" alt="Pessoa segurando um drone em um campo de trigo" width="700" height="468" loading="lazy">
+                    <figcaption>Drone em um campo aberto. Equipamentos assim são usados para monitorar plantações.</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/robotica.jpg" alt="Cabeça de um robô humanoide branco em vista lateral" width="640" height="481" loading="lazy">
+                    <figcaption>Ilustração 3D de um robô humanoide, associada à robótica.</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/educacao.jpg" alt="Pessoas diante de computadores em uma sala, com um gráfico na tela" width="700" height="467" loading="lazy">
+                    <figcaption>Pessoas trabalhando com dados em computadores, em uma sala.</figcaption>
+                </figure>
+            </div>
+
+            <div class="referencias">
+                <h3>Referências</h3>
+                <ul>
+                    <li>ORANGE JUICE. O copiloto digital: IA está revolucionando o desenvolvimento. 2025. Disponível em: <a href="https://orangejuice.com.br/ia-revolucionando-o-desenvolvimento/">orangejuice.com.br</a>. Acesso em: 18 out. 2026.</li>
+                    <li>TIFLUX. O que é e como montar um Data Center Local? Fabio Miguel Mello, 2020. Disponível em: <a href="https://tiflux.com/blog/configuracao-data-center/">tiflux.com</a>. Acesso em: 18 out. 2026.</li>
+                    <li>Foto de Florian Olivo, Unsplash, 2018: <a href="https://unsplash.com/pt-br/fotografias/linhas-de-codigos-html-4hbJ-eymZ1o">linhas de código</a>.</li>
+                    <li>Foto de Eric Stoynov, Unsplash, 2026: <a href="https://unsplash.com/pt-br/fotografias/dois-armarios-azuis-cheios-de-componentes-eletronicos-complexos-UfR_yqIcd4g">racks azuis</a>.</li>
+                    <li>Foto de Umanoide, Unsplash, 2021: <a href="https://unsplash.com/pt-br/fotografias/raio-x-do-torax-da-caixa-toracica-tHS9j3HWT1s">radiografia de tórax</a>.</li>
+                    <li>Foto de david henrichs, Unsplash, 2017: <a href="https://unsplash.com/pt-br/fotografias/fotografia-de-foco-raso-de-quadricoptero-72AYEEBJpz4">drone no campo</a>.</li>
+                    <li>Imagem 3D de Gabriele Malaspina, Unsplash, 2025: <a href="https://unsplash.com/pt-br/fotografias/um-robo-branco-esta-de-pe-na-frente-de-um-fundo-preto-CjWsslYVnPI">robô humanoide</a>.</li>
+                    <li>Foto de Anastassia Anufrieva, Unsplash, 2024: <a href="https://unsplash.com/pt-br/fotografias/um-grupo-de-pessoas-trabalhando-em-computadores-em-uma-sala-3yb7ZsaY0LY">pessoas em computadores</a>.</li>
+                    <li>Foto de Anoof C, Unsplash, 2025: <a href="https://unsplash.com/pt-br/fotografias/modelo-de-uma-cidade-moderna-com-edificios-e-edificios-cCFlQsAzyHU">maquete de cidade</a>.</li>
+                    <li>Foto de Akshat Sharma, Unsplash, 2025: <a href="https://unsplash.com/pt-br/fotografias/close-up-de-um-verde-circuito-placa-com-components-mrTVz_fosMY">placa de circuito</a>.</li>
+                    <li>Imagem 3D de Mohamed Nohassi, Unsplash, 2023: <a href="https://unsplash.com/pt-br/fotografias/um-robo-branco-com-olhos-azuis-e-um-laptop--0xMiYQmk8g">robô com laptop</a>.</li>
+                    <li>Foto de Sebastian Scholz (Nuki), Unsplash, 2019: <a href="https://unsplash.com/pt-br/fotografias/smartphone-apple-iphone-dourado-mantido-na-porta-IJkSskfEqrM">fechadura inteligente</a>.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="secao3" id="formulario">
+            <h2>Fale com a gente</h2>
+            <p>Envie uma sugestão de assunto para a página.</p>
+            <form class="formulario" action="#formulario" method="get">
+                <label for="nome">Nome</label>
+                <input id="nome" name="nome" type="text" autocomplete="name" required>
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+                <label for="nascimento">Nascimento</label>
+                <input id="nascimento" name="nascimento" type="date" autocomplete="bday">
+                <label for="area">Interesse</label>
+                <select id="area" name="area">
+                    <option>Programação</option>
+                    <option>Saúde</option>
+                    <option>Agricultura</option>
+                    <option>Robótica</option>
+                    <option>Educação</option>
+                </select>
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <section class="secao4" id="mosaico">
+            <h2>Mais imagens</h2>
+            <div class="mosaico">
+                <img src="img/projeto-cidade.jpg" alt="Maquete de uma cidade com prédios, ruas e árvores iluminados em verde" width="700" height="467" loading="lazy">
+                <img src="img/placa-circuito.jpg" alt="Close de uma placa de circuito verde com pequenos componentes eletrônicos" width="700" height="467" loading="lazy">
+                <img src="img/robo-chatbot.jpg" alt="Robô branco em 3D, com olhos azuis e a sigla AI no peito, usando um laptop" width="700" height="511" loading="lazy">
+                <img src="img/casa-inteligente.jpg" alt="Mão segurando um celular com o aplicativo de uma fechadura inteligente, ao lado de uma porta" width="700" height="467" loading="lazy">
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>Desenvolvido por Guilherme Ferreira Ferraz</p>
+        <p>Tecnologia em Análise e Desenvolvimento de Sistemas, 2026/2</p>
+    </footer>
+</body>
+</html>
